@@ -1,0 +1,13 @@
+{
+	"key.category.netheritetracker.main": "Netherite Scrap Tracker",
+	"key.netheritetracker.open_screen": "Open Tracker Menu",
+	"key.netheritetracker.toggle_hud": "Toggle Scrap HUD",
+	"netheritetracker.screen.title": "Netherite Scrap Tracker",
+	"netheritetracker.option.show_hud": "Show HUD",
+	"netheritetracker.option.show_icon": "Show Icon",
+	"netheritetracker.option.show_label": "Show Label",
+	"netheritetracker.option.show_bar": "Show Progress Bar",
+	"netheritetracker.hud.label": "Netherite Scraps",
+	"netheritetracker.screen.reset_hint": "Click the prismarine shard to reset to 0",
+	"netheritetracker.screen.reset_tooltip": "Reset netherite scraps to 0"
+}
