@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "netheritetracker",
+	"version": "${version}",
+	"name": "Netherite Scrap Tracker",
+	"description": "Client-side only: tracks netherite scraps (0-150) from wither skeletons, blazes and ancient debris, with a toggleable HUD.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.example.netheritetracker.NetheriteTrackerClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
